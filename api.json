@@ -1,0 +1,347 @@
+{
+  "category": "CONSPIRACY_THEORY",
+
+  "meta": {
+    "version": "1.0.0",
+    "schema_version": "1.0.0",
+    "last_updated": "2026-01-14",
+    "repository": "https://github.com/wyrdness/illuminati",
+    "maintainers": [
+      {
+        "name": "Wyrdness Team",
+        "github": "wyrdness",
+        "role": "maintainer"
+      }
+    ],
+    "license": {
+      "data": "CC0-1.0",
+      "content": "CC-BY-4.0"
+    }
+  },
+
+  "phenomenon": {
+    "id": "illuminati",
+    "name": "Illuminati",
+    "aliases": [
+      {
+        "name": "The Order of the Illuminati",
+        "meaning": "Full formal name"
+      },
+      {
+        "name": "Bavarian Illuminati",
+        "meaning": "Historical organization (1776-1785)"
+      },
+      {
+        "name": "The Enlightened Ones",
+        "language": "English",
+        "meaning": "Translation of Illuminati"
+      }
+    ],
+    "category": "CONSPIRACY_THEORY",
+    "subcategory": "Secret Society",
+    "tags": [
+      "secret-society",
+      "global-elite",
+      "new-world-order",
+      "historical",
+      "entertainment",
+      "symbolism"
+    ],
+    "status": "conspiracy_theory",
+    "description": {
+      "summary": "Conspiracy theory claiming a secret society called the Illuminati controls world governments, finance, media, and entertainment. The historical Bavarian Illuminati existed 1776-1785 but was disbanded; modern claims of their continued existence lack evidence.",
+      "full": "The Illuminati conspiracy theory posits that a secretive elite society controls world events, governments, financial systems, media, and entertainment industries. The historical Bavarian Illuminati was a real organization founded by Adam Weishaupt in 1776, promoting Enlightenment ideals and opposing religious influence in public life. It was banned and disbanded by the Bavarian government in 1785 after only 9 years of existence. Modern conspiracy theories claim the organization survived and now secretly orchestrates global events, controls celebrities, and works toward a New World Order. These claims lack credible evidence and are rejected by historians."
+    },
+    "etymology": {
+      "origin": "From Latin 'illuminatus' meaning 'enlightened' or 'illuminated'",
+      "meaning": "The enlightened ones",
+      "historical_use": "1776"
+    }
+  },
+
+  "classification": {
+    "taxonomy": {
+      "category": "CONSPIRACY_THEORY",
+      "type": "Secret Society",
+      "subtype": "Global Control",
+      "variant": "Historical + Modern Mythology"
+    },
+    "related_phenomena": [
+      {
+        "id": "new-world-order",
+        "name": "New World Order",
+        "relationship": "connected",
+        "description": "Illuminati allegedly architects of NWO"
+      },
+      {
+        "id": "freemasons",
+        "name": "Freemasons",
+        "relationship": "confused_with",
+        "description": "Often conflated in conspiracy theories"
+      },
+      {
+        "id": "bohemian-grove",
+        "name": "Bohemian Grove",
+        "relationship": "related",
+        "description": "Real elite gathering, conspiracy theories link it to Illuminati"
+      }
+    ]
+  },
+
+  "historical_illuminati": {
+    "founding": {
+      "date": "1776-05-01",
+      "founder": "Adam Weishaupt",
+      "location": "Ingolstadt, Bavaria",
+      "original_name": "Order of the Illuminati (Bund der Illuminaten)"
+    },
+    "purpose": {
+      "stated_goals": [
+        "Promote Enlightenment values (reason, secularism, liberty)",
+        "Oppose religious influence in public life and education",
+        "Oppose superstition and prejudice",
+        "Promote intellectual freedom"
+      ],
+      "methods": [
+        "Secret meetings and initiation ceremonies",
+        "Recruiting influential members",
+        "Infiltrating other organizations (especially Masonic lodges)",
+        "Spreading Enlightenment philosophy"
+      ]
+    },
+    "membership": {
+      "peak_size": "Approximately 2,000 members at peak",
+      "notable_members": [
+        "Adam Weishaupt (founder, philosopher)",
+        "Adolph Freiherr Knigge (recruiter, influential member)",
+        "Johann Wolfgang von Goethe (writer, unconfirmed)",
+        "Johann Gottfried Herder (philosopher, unconfirmed)"
+      ],
+      "social_composition": "Intellectuals, academics, professionals, some nobility"
+    },
+    "dissolution": {
+      "date": "1785",
+      "cause": "Banned by Bavarian government under Karl Theodor",
+      "reasons": [
+        "Fear of political subversion",
+        "Opposition from Catholic Church",
+        "Accusations of atheism and radicalism",
+        "Documents seized and published, exposing secrets"
+      ],
+      "aftermath": "Organization disbanded after only 9 years of existence"
+    },
+    "historical_reality": "The Bavarian Illuminati was a real but short-lived Enlightenment-era secret society that was genuinely disbanded in 1785. Historical records document its existence and dissolution."
+  },
+
+  "modern_conspiracy": {
+    "core_claims": [
+      {
+        "claim": "Illuminati survived 1785 dissolution",
+        "description": "Organization allegedly went deeper underground",
+        "evidence_claimed": "Symbolic references in culture",
+        "reality": "No credible historical evidence of continuation"
+      },
+      {
+        "claim": "Control world governments",
+        "description": "Allegedly manipulate politics and elections globally",
+        "evidence_claimed": "Political connections of elites",
+        "reality": "Normal political networks, no evidence of coordinated secret society"
+      },
+      {
+        "claim": "Control finance and economy",
+        "description": "Allegedly control banking systems and wealth",
+        "evidence_claimed": "Wealth concentration, banking families",
+        "reality": "Economic systems complex but not controlled by secret society"
+      },
+      {
+        "claim": "Control media and entertainment",
+        "description": "Celebrities allegedly Illuminati members or puppets",
+        "evidence_claimed": "Symbolic hand gestures, imagery in music videos",
+        "reality": "Normal use of symbolism in art; no evidence of control"
+      },
+      {
+        "claim": "Orchestrate New World Order",
+        "description": "Working toward totalitarian world government",
+        "evidence_claimed": "Globalization trends",
+        "reality": "Misinterpretation of international cooperation"
+      }
+    ],
+    "alleged_symbols": [
+      {
+        "symbol": "All-Seeing Eye",
+        "description": "Eye in triangle or pyramid",
+        "reality": "Ancient symbol used in many cultures; U.S. Great Seal predates conspiracy theories"
+      },
+      {
+        "symbol": "Pyramid",
+        "description": "Hierarchical structure symbol",
+        "reality": "Common architectural and symbolic form"
+      },
+      {
+        "symbol": "666",
+        "description": "Number of the beast",
+        "reality": "Religious symbolism, pattern-seeking in numbers"
+      },
+      {
+        "symbol": "Hand symbols",
+        "description": "Triangle, diamond, covering eye",
+        "reality": "Common gestures interpreted as signals; confirmation bias"
+      },
+      {
+        "symbol": "Owl",
+        "description": "Symbol of wisdom/Minerva",
+        "reality": "Ancient symbol of wisdom, used by many organizations"
+      }
+    ],
+    "celebrity_accusations": {
+      "description": "Celebrities accused of Illuminati membership based on:",
+      "alleged_evidence": [
+        "Hand symbols in photos/videos",
+        "Symbolic imagery in music videos",
+        "Lyrics mentioning Illuminati or symbolism",
+        "Success attributed to 'selling soul'",
+        "Occult or mystical aesthetics"
+      ],
+      "reality": "Artists use symbolism for aesthetic/provocative purposes; success attributed to talent, work, and industry connections - not secret society membership"
+    }
+  },
+
+  "conspiracy_evolution": {
+    "timeline": [
+      {
+        "period": "1797",
+        "event": "John Robison publishes 'Proofs of a Conspiracy'",
+        "significance": "Early conspiracy book blaming Illuminati for French Revolution",
+        "reality": "Discredited; Illuminati disbanded over decade earlier"
+      },
+      {
+        "period": "1800s",
+        "event": "Anti-Masonic movement in America",
+        "significance": "Fear of secret societies spreads",
+        "context": "Illuminati confused with Freemasons"
+      },
+      {
+        "period": "1960s-70s",
+        "event": "Discordianism and satire",
+        "significance": "'Illuminatus!' trilogy by Robert Shea & Robert Anton Wilson",
+        "context": "Satirical fiction later taken seriously by conspiracy theorists"
+      },
+      {
+        "period": "1990s",
+        "event": "New World Order conspiracy theories surge",
+        "significance": "Illuminati incorporated into NWO conspiracy theories",
+        "context": "Post-Cold War anxiety, internet spread"
+      },
+      {
+        "period": "2000s",
+        "event": "Dan Brown's novels",
+        "significance": "'Angels & Demons' (2000) features Illuminati",
+        "context": "Fiction popularizes Illuminati in mainstream culture"
+      },
+      {
+        "period": "2010s",
+        "event": "Hip-hop and internet culture",
+        "significance": "Illuminati references in rap, meme culture, YouTube",
+        "context": "Mixture of serious belief, satire, and marketing"
+      }
+    ],
+    "modern_spread": "Internet, YouTube conspiracy videos, social media, hip-hop culture, memes (both serious and satirical)"
+  },
+
+  "psychology": {
+    "cognitive_factors": [
+      {
+        "factor": "Pattern-seeking",
+        "description": "Finding meaningful patterns in random symbols",
+        "relevance": "Seeing Illuminati symbols everywhere"
+      },
+      {
+        "factor": "Agency detection",
+        "description": "Attributing events to intentional agents rather than complex systems",
+        "relevance": "World events attributed to Illuminati control rather than complex geopolitical/economic factors"
+      },
+      {
+        "factor": "Simplification of complexity",
+        "description": "Simple explanation for complex world",
+        "relevance": "Easier to blame secret society than understand systemic issues"
+      },
+      {
+        "factor": "Confirmation bias",
+        "description": "Interpreting all evidence as supporting belief",
+        "relevance": "Every symbol or celebrity gesture seen as proof"
+      }
+    ],
+    "social_factors": [
+      "Distrust of elites and institutions",
+      "Feeling of powerlessness in complex world",
+      "Community around shared belief",
+      "Special knowledge/awareness identity",
+      "Entertainment and cultural engagement (memes, music)"
+    ]
+  },
+
+  "pop_culture": {
+    "literature": [
+      "Robert Shea & Robert Anton Wilson - 'The Illuminatus! Trilogy' (1975) - satirical fiction",
+      "Dan Brown - 'Angels & Demons' (2000) - thriller novel",
+      "Umberto Eco - 'Foucault's Pendulum' (1988) - literary fiction"
+    ],
+    "film_tv": [
+      "Angels & Demons (2009) - film adaptation",
+      "The Illuminati (2005) - documentary series",
+      "Numerous YouTube conspiracy documentaries"
+    ],
+    "music": [
+      "Hip-hop references (Jay-Z, Beyoncé, others - often satirical or for attention)",
+      "Madonna, Lady Gaga - use of imagery (artistic, not literal membership)",
+      "Metal bands - occult imagery for aesthetics"
+    ],
+    "internet": [
+      "Memes (mixture of satire and belief)",
+      "YouTube conspiracy channels",
+      "Social media hashtags",
+      "Parody and serious content intermingled"
+    ]
+  },
+
+  "debunking": {
+    "historical_evidence": "Bavarian Illuminati definitively disbanded in 1785. No credible historical evidence of continuation. Archival records document dissolution.",
+    "logical_problems": [
+      "No whistleblowers from alleged massive organization",
+      "No concrete evidence despite digital age",
+      "Symbols cited predate alleged organization or have other explanations",
+      "Celebrity 'evidence' is normal artistic expression",
+      "Complexity of actual world control would be impossibly difficult"
+    ],
+    "expert_consensus": "Historians universally agree historical Illuminati dissolved in 1785. No evidence of modern continuation. Conspiracy theories are modern mythology, not historical reality."
+  },
+
+  "sources": [
+    {
+      "id": "melanson-2009",
+      "type": "book",
+      "title": "The Secret History of the American Empire",
+      "authors": ["Terry Melanson"],
+      "publication": "Trine Day",
+      "date": "2009",
+      "isbn": "978-0979988622"
+    },
+    {
+      "id": "mckeown-2014",
+      "type": "book",
+      "title": "A Culture of Conspiracy: Apocalyptic Visions in Contemporary America",
+      "authors": ["Michael Barkun"],
+      "publication": "University of California Press",
+      "date": "2014",
+      "isbn": "978-0520276826"
+    },
+    {
+      "id": "britannica-illuminati",
+      "type": "website",
+      "title": "Illuminati",
+      "organization": "Encyclopedia Britannica",
+      "url": "https://www.britannica.com/topic/Illuminati-group-designation",
+      "accessed": "2026-01-14"
+    }
+  ]
+}
