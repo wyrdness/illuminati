@@ -1,345 +1,153 @@
 # Illuminati
 
-> *"The real Illuminati existed for 9 years. The conspiracy theory has lasted over 200."*
+> The Illuminati refers both to a real secret society founded in Bavaria in 1776 (suppressed by 1785) and to the enduring conspiracy theory claiming that organization secretly survived to control world governments, finance, and media.
 
-[![API Version](https://img.shields.io/badge/api-v1.0.0-blue)]()
-[![Last Updated](https://img.shields.io/badge/updated-2026--01--14-green)]()
-[![Status](https://img.shields.io/badge/status-CONSPIRACY_THEORY-orange)]()
+[![API Version](https://img.shields.io/badge/api-v1.1.0-blue)]() [![Last Updated](https://img.shields.io/badge/updated-2026-05-08-green)]() [![Sightings](https://img.shields.io/badge/sightings-0-orange)]() ![Status](https://img.shields.io/badge/status-historical-blue)
 
 ---
-
 ## Quick Reference
 
 | Property | Value |
-|----------|-------|
+|---|---|
 | **ID** | `illuminati` |
 | **Category** | CONSPIRACY_THEORY |
-| **Classification** | Secret Society / Global Control |
-| **Historical Period** | 1776-1785 (actual organization) |
-| **Conspiracy Era** | 1797-present |
-| **Status** | Historical group real but defunct; modern claims unfounded |
+| **Subcategory** | Secret society / global control conspiracy |
+| **First recorded** | 1776-05-01 |
+| **Primary range** | The historical society operated in Bavaria and spread to central Europe |
+| **Status** | historical |
 
 ---
-
 ## Overview
 
-The Illuminati conspiracy theory claims that a secret elite society controls world governments, finance, media, and entertainment. While a real organization called the Bavarian Illuminati existed from 1776-1785, it was disbanded by the Bavarian government and no credible evidence supports claims of its continuation.
-
-**Historical Reality**: The Order of the Illuminati was founded by Adam Weishaupt in Bavaria on May 1, 1776. It promoted Enlightenment values, opposed religious influence in public life, and recruited intellectuals and professionals. After only 9 years, it was banned and disbanded in 1785.
-
-**Modern Conspiracy**: Claims the Illuminati survived, went underground, and now secretly controls global events, governments, finance, media, and celebrities. These claims lack credible evidence and are rejected by historians.
+The name 'Illuminati' covers two distinct but related phenomena. First, the historical Bavarian Illuminati: a real Enlightenment-era secret society founded on May 1, 1776 by Adam Weishaupt, a professor at the University of Ingolstadt, originally named the Bund der Perfektibilisten (Covenant of Perfectibility) and renamed Illuminatenorden in April 1778. The organization's stated goals were to oppose superstition, obscurantism, religious influence over public life, and abuses of state power. At its peak it had approximately 650 verified members including Goethe, Herder, and various German nobles. Adolph Knigge joined in 1780 and created the order's elaborate degree system. The Bavarian government banned secret societies by edicts in 1784 and 1785, and the organization was effectively destroyed; Weishaupt fled into exile. The seized documents were published by the government in 1787. Second, the conspiracy theory: beginning in 1797–1798, French Jesuit exile Augustin Barruel and Scottish writer John Robison independently published works claiming the Illuminati had survived and orchestrated the French Revolution. These claims were accepted by some contemporary commentators, spread to the United States (where Rev. Jedidiah Morse delivered an anti-Illuminati sermon on May 9, 1798), and have evolved through multiple iterations into modern conspiracy theories positing a shadowy elite controlling world events. Scholarly consensus holds that the historical Illuminati did not survive its suppression, and that modern Illuminati conspiracy theories are not supported by credible evidence.
 
 ---
+## Names & Aliases
 
-## Etymology & Names
+| Name | Origin | Meaning |
+|---|---|---|
+| Bavarian Illuminati | English / Global | Historical secret society founded in Bavaria in 1776 |
+| Illuminatenorden | German / Bavaria | Order of the Illuminated Ones |
+| Bund der Perfektibilisten | German / Bavaria | Covenant of Perfectibility (original name, 1776–1778) |
+| The Order | English / Global | Shorthand used in conspiracy literature |
 
-### Primary Name
-- **Illuminati** — From Latin "illuminatus" meaning "enlightened" or "illuminated"
+## Etymology
 
-### Alternative Names
-
-| Name | Meaning |
-|------|---------|
-| The Order of the Illuminati | Full formal name |
-| Bavarian Illuminati | Historical organization (1776-1785) |
-| The Enlightened Ones | English translation |
-
----
-
-## Classification
-
-### Taxonomy
-```
-Category: CONSPIRACY_THEORY
-├── Type: Secret Society
-├── Subtype: Global Control
-└── Variant: Historical + Modern Mythology
-```
-
-### Related Phenomena
-
-| Phenomenon | Relationship | Description |
-|------------|--------------|-------------|
-| [New World Order](/new-world-order) | Connected | Illuminati allegedly architects of NWO |
-| Freemasons | Confused with | Often conflated in conspiracy theories |
-| [Bohemian Grove](/bohemian-grove) | Related | Real elite gathering linked in theories |
+- **Origin**: Latin illuminati, 'the enlightened ones.' The historical order adopted the name to signify those illuminated by Enlightenment reason.
+- **Meaning**: From Latin illuminare, 'to illuminate'; the illuminati are those possessing special knowledge or enlightenment.
+- **First use**: 1776 (historical society, as 'Bund der Perfektibilisten'); 1778 (renamed 'Illuminatenorden'); 1797 (conspiracy theory, Barruel)
 
 ---
+## Related Phenomena
 
-## Historical Illuminati (1776-1785)
-
-### The Real Organization
-
-| Aspect | Details |
-|--------|---------|
-| **Founded** | May 1, 1776 |
-| **Founder** | Adam Weishaupt (philosopher, law professor) |
-| **Location** | Ingolstadt, Bavaria |
-| **Duration** | 9 years (1776-1785) |
-| **Peak Membership** | ~2,000 members |
-| **Disbanded** | 1785 (banned by Bavarian government) |
-
-### Stated Goals
-
-The historical Illuminati promoted **Enlightenment values**:
-
-✓ Reason and rational thinking  
-✓ Secularism (separation of church and state)  
-✓ Individual liberty  
-✓ Opposition to superstition and prejudice  
-✓ Intellectual freedom  
-✓ Opposing religious influence in education  
-
-### Methods
-
-- Secret meetings and initiation ceremonies
-- Recruiting influential members (academics, professionals, some nobility)
-- Infiltrating Masonic lodges to spread ideas
-- Promoting Enlightenment philosophy
-- Using coded language and pseudonyms
-
-### Notable Members
-
-| Name | Role/Occupation |
-|------|----------------|
-| **Adam Weishaupt** | Founder, law professor, philosopher |
-| **Adolph Freiherr Knigge** | Recruiter, influential organizer |
-| Johann Wolfgang von Goethe | Writer (membership unconfirmed) |
-| Johann Gottfried Herder | Philosopher (membership unconfirmed) |
-
-### Dissolution (1785)
-
-**Why They Were Banned**:
-- Fear of political subversion by Bavarian rulers
-- Strong opposition from Catholic Church
-- Accusations of atheism and radicalism
-- Internal documents seized and published by government
-- Paranoia about secret societies after French Revolution fears
-
-**What Happened**:
-- Karl Theodor, Elector of Bavaria, issued edicts banning secret societies (1784-1785)
-- Organization disbanded
-- Members scattered
-- Documents and records made public
-- **No credible evidence of continuation beyond 1785**
+- [New World Order](../new-world-order/) — _related_: Broader conspiracy theory of global elite governance into which Illuminati mythology has been absorbed
+- [Freemasonry](../freemasons/) — _related_: Knigge integrated Masonic lodge degrees into the Illuminati degree structure; later conspiracy theories conflate the two organizations
 
 ---
+## Physical Description
 
-## Modern Conspiracy Theory
+- **Morphology**: Not applicable — the Illuminati is a human organization (historical) or a posited hidden network (conspiracy theory), not a creature.
 
-### Core Claims (Unsubstantiated)
+## Reported Abilities
 
-| Claim | Description | Reality |
-|-------|-------------|---------|
-| **Survived 1785** | Organization went deeper underground | No credible historical evidence |
-| **Control governments** | Manipulate global politics and elections | Normal political networks, no secret society proven |
-| **Control finance** | Control banking systems and wealth | Economic complexity, not secret society control |
-| **Control media** | Manipulate news and entertainment | Market forces, not secret coordination |
-| **Celebrity membership** | Entertainers are members or puppets | Artistic symbolism misinterpreted as membership |
-| **New World Order** | Orchestrating totalitarian world government | Misinterpretation of globalization |
+| Ability | Description | Frequency | Evidence |
+|---|---|---|---|
+| Recruitment and infiltration (historical) | The historical order recruited professionals including academics, doctors, lawyers, clergy, and nobility across Bavaria and into Austria, Warsaw, and Switzerland | common | documented |
+| Global control (conspiracy theory) | Conspiracy theories attribute to the Illuminati the ability to control governments, finance, media, and entertainment from behind the scenes | always | speculation |
 
-### Alleged "Evidence" (Debunked)
+## Behavior
 
-#### Symbols
-
-| Symbol | Conspiracy Claim | Reality |
-|--------|------------------|---------|
-| **All-Seeing Eye** | Illuminati control symbol | Ancient symbol in many cultures; U.S. Great Seal design predates conspiracy |
-| **Pyramid** | Hierarchical control structure | Common architectural and symbolic form worldwide |
-| **666** | Mark of the beast / Illuminati | Religious symbolism; pattern-seeking in numbers |
-| **Hand symbols** | Triangle, diamond, covering eye | Common gestures misinterpreted; confirmation bias |
-| **Owl** | Minerva/wisdom symbol | Ancient symbol used by many groups |
-
-#### Celebrity "Evidence"
-
-**Claims**: Celebrities accused based on:
-- Hand symbols in photos/videos
-- Symbolic imagery in music videos  
-- Lyrics mentioning Illuminati
-- Success attributed to "selling soul"
-- Occult/mystical aesthetics
-
-**Reality**:
-- Artists use symbolism for aesthetic/provocative purposes
-- Marketing and attention-seeking
-- Success from talent, work, industry connections
-- Satire and irony often taken literally
-- No credible evidence of actual secret society membership
+- **Activity**: unknown
+- **Disposition**: variable
+- **Social structure**: colony
+- **Habitat**: courts, universities, Masonic lodges, government institutions
 
 ---
+## Distribution
 
-## Evolution of the Conspiracy
+The historical society operated in Bavaria and spread to central Europe. The conspiracy theory is globally distributed.
 
-### Timeline
+### Hotspots
 
-| Period | Event | Significance |
-|--------|-------|--------------|
-| **1785** | Historical Illuminati disbanded | Actual organization ends |
-| **1797** | John Robison's "Proofs of a Conspiracy" | Blames Illuminati for French Revolution (discredited) |
-| **1800s** | Anti-Masonic movement (USA) | Secret society fears; Illuminati confused with Freemasons |
-| **1960s-70s** | "Illuminatus!" trilogy published | Satirical fiction later taken seriously |
-| **1990s** | New World Order theories surge | Illuminati incorporated into NWO conspiracies |
-| **2000** | Dan Brown's "Angels & Demons" | Fiction popularizes Illuminati mainstream |
-| **2010s** | Hip-hop & internet culture | References in rap, memes, YouTube (mix of belief/satire) |
-
-### Modern Spread
-
-- **Internet & YouTube**: Conspiracy videos, algorithmic amplification
-- **Social Media**: Memes, hashtags, viral content
-- **Hip-Hop Culture**: References by Jay-Z, Beyoncé, others (often satirical/marketing)
-- **Popular Fiction**: Dan Brown novels, TV shows, movies
-- **Mixture**: Serious belief, satire, irony, and marketing intermingled
+| Location | Region | Sightings | Peak |
+|---|---|---|---|
+| University of Ingolstadt | Bavaria, Germany |  |  |
 
 ---
+## Historical Timeline
 
-## Pop Culture Impact
+| Date | Event | Significance |
+|---|---|---|
+| 1776-05-01 | Adam Weishaupt founds the Bund der Perfektibilisten at Ingolstadt; renamed Illuminatenorden in April 1778 | Foundation of the historical organization |
+| 1780-01-01 | Adolph Knigge joins the order and creates its elaborate three-class degree system including integrated Masonic lodge degrees | Major expansion of organizational structure |
+| 1784-01-01 | Charles Theodore, Elector of Bavaria bans secret societies; initial edicts against the order | Beginning of official suppression |
+| 1785-03-02 | Government edict of March 2, 1785 deals 'deathblow to the Illuminati in Bavaria'; Weishaupt flees | Effective end of the historical organization |
+| 1787-01-01 | Bavarian government publishes seized Illuminati documents | Public disclosure of the order's actual activities and membership |
+| 1797-01-01 | Augustin Barruel publishes Memoirs Illustrating the History of Jacobinism (1797–1798), claiming the Illuminati survived and orchestrated the French Revolution | Origin of the Illuminati conspiracy theory |
+| 1798-01-01 | John Robison publishes Proofs of a Conspiracy; Rev. Jedidiah Morse delivers anti-Illuminati sermon in the US on May 9, 1798 | Conspiracy theory reaches the United States |
 
-### Literature
+## Evidence
 
-- **"The Illuminatus! Trilogy"** (1975) by Robert Shea & Robert Anton Wilson — Satirical fiction blend
-- **"Angels & Demons"** (2000) by Dan Brown — Thriller featuring Illuminati
-- **"Foucault's Pendulum"** (1988) by Umberto Eco — Literary exploration of conspiracy thinking
+### Documentary
 
-### Film & TV
-
-- **"Angels & Demons"** (2009) — Film adaptation
-- Numerous documentaries (various quality and credibility)
-- TV series episodes featuring Illuminati themes
-
-### Music
-
-- **Hip-Hop**: Jay-Z, Beyoncé, Kanye West (often satirical or for attention)
-- **Pop**: Madonna, Lady Gaga (artistic imagery, not literal membership)
-- **Metal**: Occult aesthetics (artistic choice)
-
-### Internet Culture
-
-- **Memes**: Illuminati confirmed (satirical/serious blend)
-- **YouTube**: Conspiracy channels and debunking channels
-- **Parody**: Intentional use of symbols for humor
+| Name | Date | Description | Status |
+|---|---|---|---|
+| Bavarian government's published Illuminati documents (1787) |  | Documents seized from Illuminati members and published by the Bavarian government in 1787, documenting the order's actual membership, structure, and activities. | verified |
+| Memoirs Illustrating the History of Jacobinism — Augustin Barruel (1797–1798) |  | Four-volume work by French Jesuit exile claiming the Illuminati survived and orchestrated the French Revolution. Origin document of the Illuminati conspiracy theory. | debunked |
 
 ---
+## Theories & Explanations
 
-## Psychology of Belief
+### Scientific
 
-### Why People Believe
+**Enlightenment secret society** _(Mainstream historical scholarship)_
 
-| Factor | Description | Relevance |
-|--------|-------------|-----------|
-| **Pattern-seeking** | Finding patterns in randomness | Seeing symbols everywhere as "proof" |
-| **Agency detection** | Attributing events to intentional control | Complex systems simplified to Illuminati control |
-| **Need for simplicity** | Simple explanations for complex world | Easier than understanding geopolitics/economics |
-| **Confirmation bias** | Interpreting all evidence as supporting belief | Every symbol or gesture becomes evidence |
-| **Powerlessness** | Feeling lack of control | Conspiracy provides explanation for inequality |
+The historical Bavarian Illuminati was a genuine Enlightenment-era organization with rationalist, anti-clerical goals, no supernatural dimension, and verifiable membership of approximately 650 people. It was successfully suppressed by 1785.
 
-### Social Factors
+### Skeptical
 
-- Distrust of elites and institutions
-- Community and identity around belief
-- Special knowledge ("I know the truth")
-- Entertainment value (memes, culture)
-- Blurred lines between satire and belief
+**Conspiracy theory as political panic** _(General historical scholarship, Wikipedia / Illuminati article citing scholarly consensus)_
 
----
+The Illuminati conspiracy theory originated as a politically motivated explanation for the French Revolution and subsequent social upheaval, and has been sustained by cultural anxiety rather than evidence. Scholarly consensus: the historical organization did not survive its 1785 suppression.
 
-## Debunking
 
-### Historical Evidence
+## Popular Culture
 
-✓ **Bavarian Illuminati definitively disbanded in 1785**  
-✓ **Government archives document dissolution**  
-✓ **No credible historical evidence of continuation**  
-✓ **Documents seized and published in 1780s**  
+**Literature**: Barruel, A. (1797–1798), Memoirs Illustrating the History of Jacobinism; Robison, J. (1798), Proofs of a Conspiracy; Umberto Eco, Foucault's Pendulum (1988) — satirical novel involving Illuminati mythology; Dan Brown, Angels & Demons (2000)
 
-### Logical Problems
+**Film / TV**: Lara Croft: Tomb Raider (2001); Numerous documentaries and YouTube content since 2000s
 
-1. **No whistleblowers**: Alleged massive organization with no credible insiders coming forward
-2. **No concrete evidence**: Despite digital age, no proof of coordination
-3. **Symbol misattribution**: Symbols predate alleged organization or have other explanations
-4. **Celebrity "evidence"**: Normal artistic expression misinterpreted
-5. **Impossible coordination**: Complexity of controlling world would be impossibly difficult to maintain in secret
-6. **Economic contradiction**: Wealthy/powerful have conflicting interests, not unified control
-
-### Expert Consensus
-
-Historians universally agree:
-- Historical Illuminati dissolved in 1785
-- No evidence of modern continuation
-- Conspiracy theories are modern mythology, not history
+**Other**: Steve Jackson Games, Illuminati card game (1982); Illuminati symbolism in music video conspiracy culture
 
 ---
+## Research
 
-## The Bottom Line
+### Researchers
 
-### What Was Real
+| Name | Affiliation | Contribution | Period |
+|---|---|---|---|
+| Adam Weishaupt | University of Ingolstadt | Founded the historical Bavarian Illuminati on May 1, 1776 | 1776–1785 |
+| Adolph Knigge | Illuminatenorden | Joined 1780; created the order's elaborate degree system; departed July 1784 | 1780–1784 |
+| Augustin Barruel | French Jesuit exile | Created the foundational Illuminati conspiracy theory in Memoirs Illustrating the History of Jacobinism (1797–1798) | 1797–1798 |
 
-✅ **Bavarian Illuminati existed 1776-1785**  
-✅ **Founded by Adam Weishaupt**  
-✅ **Promoted Enlightenment values**  
-✅ **~2,000 members at peak**  
-✅ **Banned and disbanded by Bavarian government in 1785**  
-✅ **Documents and records preserved in archives**  
-
-### What Is NOT Real
-
-❌ Organization survived past 1785  
-❌ Secret control of world governments  
-❌ Control of finance and banking  
-❌ Celebrity membership or control  
-❌ Orchestrating New World Order  
-❌ Symbolic hand gestures as secret signals  
-
-### Evidence Status
-
-- **Historical Illuminati**: Well-documented, disbanded 1785
-- **Modern Illuminati**: No credible evidence
-- **Conspiracy claims**: Lack supporting evidence; based on misinterpretation and pattern-seeking
+The Illuminati conspiracy theory is an active subject of study in political science, sociology of religion, and media studies as a case study in the spread and persistence of conspiracy thinking.
 
 ---
+## Sources
 
-## API Reference
+See [SOURCES.md](SOURCES.md) for the complete bibliography.
 
-Machine-readable data is available in [`api.json`](api.json).
 
-### Data Access
+## How to Report a Sighting
 
-```javascript
-// Using WyrdnessAPI
-const wyrd = new WyrdnessAPI();
-const illuminati = await wyrd.getPhenomenon('illuminati');
-```
-
-### Direct Access
-
-```
-Raw JSON: https://raw.githubusercontent.com/wyrdness/illuminati/main/api.json
-```
+1. **GitHub Issue**: [Submit Sighting Report](../../issues/new?template=sighting_report.yml)
+2. Provide date, location, witnesses, description, conditions, and any evidence.
 
 ---
-
-## Sources & References
-
-See [SOURCES.md](SOURCES.md) for complete bibliography.
-
-### Key Sources
-
-- Barkun, M. (2014). *A Culture of Conspiracy: Apocalyptic Visions in Contemporary America*. University of California Press.
-- Encyclopedia Britannica. "Illuminati." https://www.britannica.com/
-- Historical archives documenting 1776-1785 organization.
-
----
-
 ## License
 
-- **Content**: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
-- **Data**: [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)
+Content: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)  
+Data: [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)  
 
 ---
-
-<div align="center">
-
-*Part of the [Wyrdness](https://github.com/wyrdness) Paranormal Archive*
-
-[Suggest Correction](../../issues/new?template=correction.yml) • [Full API](api.json)
-
-</div>
+_Auto-generated from `api.json`. Do not edit by hand — edit `api.json` and run `make repo-docs`._
